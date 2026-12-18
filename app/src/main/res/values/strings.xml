@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voxa</string>
+    <string name="accessibility_service_label">Voxa Dictation</string>
+    <string name="accessibility_service_description">Allows Voxa to paste dictated text at your cursor, read selected text for Command Mode, press Enter on voice command, and listen for your hardware talk key in any app.</string>
+</resources>
